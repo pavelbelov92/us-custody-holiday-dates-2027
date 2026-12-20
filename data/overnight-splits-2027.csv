@@ -1,0 +1,8 @@
+pattern_id,pattern_name,cycle_days,parent_a_nights_2027,parent_b_nights_2027,parent_a_pct,parent_b_pct,annual_exchanges_2027,max_consecutive_nights_a,max_consecutive_nights_b,calculator_url
+alt-weeks,Alternating weeks,14,183,182,50.1,49.9,52,7,7,https://custodyyear.com/overnight-calculator?pattern=alt-weeks
+2-2-3,2-2-3,14,183,182,50.1,49.9,156,3,3,https://custodyyear.com/overnight-calculator?pattern=2-2-3
+2-2-5-5,2-2-5-5,14,183,182,50.1,49.9,104,5,5,https://custodyyear.com/overnight-calculator?pattern=2-2-5-5
+3-4-4-3,3-4-4-3,14,182,183,49.9,50.1,104,4,4,https://custodyyear.com/overnight-calculator?pattern=3-4-4-3
+4-3,60/40 (4-3 every week),7,208,157,57,43,104,4,3,https://custodyyear.com/overnight-calculator?pattern=4-3
+5-2,70/30 (every weekend),7,260,105,71.2,28.8,104,5,2,https://custodyyear.com/overnight-calculator?pattern=5-2
+eow,Every other weekend,14,53,312,14.5,85.5,52,2,12,https://custodyyear.com/overnight-calculator?pattern=eow

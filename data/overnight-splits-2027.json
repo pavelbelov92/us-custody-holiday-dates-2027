@@ -1,0 +1,102 @@
+{
+  "dataset": "US Custody Schedule Overnight Counts and Exchanges (2027)",
+  "year": 2027,
+  "total_nights": 365,
+  "note": "Exact 2027 counts before holiday overrides (2027 starts on Friday, Jan 1 and is not a leap year).",
+  "license": "CC-BY-4.0",
+  "publisher": "Custody Year",
+  "url": "https://custodyyear.com/overnight-calculator",
+  "schedules": [
+    {
+      "pattern_id": "alt-weeks",
+      "pattern_name": "Alternating weeks",
+      "cycle_days": 14,
+      "parent_a_nights_2027": 183,
+      "parent_b_nights_2027": 182,
+      "parent_a_pct": 50.1,
+      "parent_b_pct": 49.9,
+      "annual_exchanges_2027": 52,
+      "max_consecutive_nights_a": 7,
+      "max_consecutive_nights_b": 7,
+      "calculator_url": "https://custodyyear.com/overnight-calculator?pattern=alt-weeks"
+    },
+    {
+      "pattern_id": "2-2-3",
+      "pattern_name": "2-2-3",
+      "cycle_days": 14,
+      "parent_a_nights_2027": 183,
+      "parent_b_nights_2027": 182,
+      "parent_a_pct": 50.1,
+      "parent_b_pct": 49.9,
+      "annual_exchanges_2027": 156,
+      "max_consecutive_nights_a": 3,
+      "max_consecutive_nights_b": 3,
+      "calculator_url": "https://custodyyear.com/overnight-calculator?pattern=2-2-3"
+    },
+    {
+      "pattern_id": "2-2-5-5",
+      "pattern_name": "2-2-5-5",
+      "cycle_days": 14,
+      "parent_a_nights_2027": 183,
+      "parent_b_nights_2027": 182,
+      "parent_a_pct": 50.1,
+      "parent_b_pct": 49.9,
+      "annual_exchanges_2027": 104,
+      "max_consecutive_nights_a": 5,
+      "max_consecutive_nights_b": 5,
+      "calculator_url": "https://custodyyear.com/overnight-calculator?pattern=2-2-5-5"
+    },
+    {
+      "pattern_id": "3-4-4-3",
+      "pattern_name": "3-4-4-3",
+      "cycle_days": 14,
+      "parent_a_nights_2027": 182,
+      "parent_b_nights_2027": 183,
+      "parent_a_pct": 49.9,
+      "parent_b_pct": 50.1,
+      "annual_exchanges_2027": 104,
+      "max_consecutive_nights_a": 4,
+      "max_consecutive_nights_b": 4,
+      "calculator_url": "https://custodyyear.com/overnight-calculator?pattern=3-4-4-3"
+    },
+    {
+      "pattern_id": "4-3",
+      "pattern_name": "60/40 (4-3 every week)",
+      "cycle_days": 7,
+      "parent_a_nights_2027": 208,
+      "parent_b_nights_2027": 157,
+      "parent_a_pct": 57,
+      "parent_b_pct": 43,
+      "annual_exchanges_2027": 104,
+      "max_consecutive_nights_a": 4,
+      "max_consecutive_nights_b": 3,
+      "calculator_url": "https://custodyyear.com/overnight-calculator?pattern=4-3"
+    },
+    {
+      "pattern_id": "5-2",
+      "pattern_name": "70/30 (every weekend)",
+      "cycle_days": 7,
+      "parent_a_nights_2027": 260,
+      "parent_b_nights_2027": 105,
+      "parent_a_pct": 71.2,
+      "parent_b_pct": 28.8,
+      "annual_exchanges_2027": 104,
+      "max_consecutive_nights_a": 5,
+      "max_consecutive_nights_b": 2,
+      "calculator_url": "https://custodyyear.com/overnight-calculator?pattern=5-2"
+    },
+    {
+      "pattern_id": "eow",
+      "pattern_name": "Every other weekend",
+      "cycle_days": 14,
+      "parent_a_nights_2027": 53,
+      "parent_b_nights_2027": 312,
+      "parent_a_pct": 14.5,
+      "parent_b_pct": 85.5,
+      "annual_exchanges_2027": 52,
+      "max_consecutive_nights_a": 2,
+      "max_consecutive_nights_b": 12,
+      "calculator_url": "https://custodyyear.com/overnight-calculator?pattern=eow"
+    }
+  ]
+}
